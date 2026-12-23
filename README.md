@@ -50,3 +50,18 @@ The scroll container supports sections taller than one viewport. Theme changes f
 The Kigali Smart Bus entry is a frontend simulation, not a live vehicle-tracking service. E-SHIME is an application prototype, not a validated clinical service. Public project links and stack descriptions were reviewed against repository files in November 2026. Private work appears as owner-approved project summaries. Private source code, raw status reports, operational configuration, and private repository URLs remain excluded.
 
 The original landing layout and image are preserved. The shader wave uses a frame-independent clock at 0.15 radians per second (about 42 seconds per cycle), and respects reduced-motion preferences. Project filters and search help navigate the larger catalog.
+
+<!-- ACTIVITY:START -->
+_Updated automatically. Nothing outside these markers is touched._
+
+| Field | Value |
+| --- | --- |
+| Last checked | 2026-12-23T16:00:43+02:00 |
+| Primary language | JavaScript (plus CSS, Python, HTML) |
+| Open issues | 0 |
+| Last human commit | 2026-11-16 |
+
+Recent checks:
+
+- 2026-12-23T16:00:43+02:00
+<!-- ACTIVITY:END -->
